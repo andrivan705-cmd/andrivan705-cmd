@@ -20,8 +20,9 @@
 | Backend и продакшен | `FastAPI`, `Pydantic`, `SQLAlchemy`, `Uvicorn` |
 | Инструменты | `Git`, `GitHub`, `Jupyter Notebook`, `Google Colab` |
 
-## Ключевые проекты
+## Мои проекты 👇:
 
-| Проект | Архитектура | Результат |
-| --- | --- | --- |
-| [Рекомендательная система постов](https://github.com/andrivan705-cmd/pet_project_rec_system) | FastAPI и PostgreSQL. Персональное ранжирование на XGBoost в контроле и CatBoost с текстовыми эмбеддингами DistilBERT в тесте. | В двухнедельном A/B-тесте онлайн HitRate@5 выросла с 70,665% до 71,983% (**+1,32 п.п.**, $p = 4{,}72 \times 10^{-8}$). |
+| Название проекта | Описание проекта | Стек |
+| :--- | :--- | :--- |
+| **Проект 1**<br>Сервис персональных рекомендаций постов ([github](https://github.com)) | Построение рекомендательной системы (от SQL-бейзлайна и XGBoost до CatBoost с текстовыми эмбеддингами DistilBERT) и REST API сервиса. Проведение двухнедельного онлайн A/B-теста: проверка SRM, бакетирование (100 бакетов), t-тест Уэлча и критерий Манна–Уитни. Прирост онлайн HitRate@5 на +1.32 п.п. (с 70.67% до 71.98%, p < 0.001). | `Python`, `FastAPI`, `PostgreSQL`, `Pandas`, `NumPy`, `SciPy`, `Scikit-learn`, `XGBoost`, `CatBoost`, `Transformers (DistilBERT)` |
+
